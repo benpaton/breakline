@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797120247130,
+      "tag": "0000_mako_scores",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797121280154,
+      "tag": "0001_leaderboard_rider",
+      "breakpoints": true
+    }
+  ]
+}

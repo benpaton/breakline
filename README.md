@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # BREAKLINE
 
 [Play BREAKLINE](https://breakline-mako-bay.bengyp12.chatgpt.site) on desktop or mobile.
